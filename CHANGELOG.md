@@ -3,7 +3,7 @@
 ## 2.17.0 / 2026-12-21
 
 * [Added] Bump Datadog Cluster Agent to version 7.86.2. Read more about it [here](https://github.com/DataDog/datadog-agent/blob/main/CHANGELOG.rst#7862).
-* [Changed] [AGENT-17327] Expose Cluster Agent site and FQDN conversion settings. See [#85](https://github.com/DataDog/datadog-cluster-agent-boshrelease/pull/85).
+* [Added] Expose Cluster Agent site and FQDN conversion settings. See [#85](https://github.com/DataDog/datadog-cluster-agent-boshrelease/pull/85).
 
 ## 2.16.0 / 2026-09-01
 
