@@ -1,0 +1,21 @@
+name: datadog-cluster-agent
+version: 2.17.0
+commit_hash: d495654
+uncommitted_changes: true
+jobs:
+- name: datadog-cluster-agent
+  version: 3f8438aaacbde21ffab158a34c4ac96425cf129a4eb9685f73c672b167f5441c
+  fingerprint: 3f8438aaacbde21ffab158a34c4ac96425cf129a4eb9685f73c672b167f5441c
+  sha1: sha256:57bb7a88f62d42a2962541ded0baac70867b51bdec4cc8b62bda5446267c92d9
+  packages:
+  - datadog-cluster-agent
+packages:
+- name: datadog-cluster-agent
+  version: 6a5ade42e4a3093f7593a47db5926f62fff310e95ac7c8ecb84c49be24b71296
+  fingerprint: 6a5ade42e4a3093f7593a47db5926f62fff310e95ac7c8ecb84c49be24b71296
+  sha1: sha256:df988e99c80d4dc0103004fac89fe38ee0bf11aae415c18c636aae52659f60af
+  dependencies: []
+license:
+  version: 3e1bfe6017d53b457ee5186e88c5d6f39858c4f2eabce9cb42ba984c78bb8130
+  fingerprint: 3e1bfe6017d53b457ee5186e88c5d6f39858c4f2eabce9cb42ba984c78bb8130
+  sha1: sha256:604c4817064dab2b17591fc0e4dd1d88f8d11e7d42eb55f7320939b390c246ae
