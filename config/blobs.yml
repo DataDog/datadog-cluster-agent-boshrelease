@@ -1,4 +1,4 @@
 datadog-cluster-agent/datadog-cluster-agent-cloudfoundry.tar.xz:
-  size: 39577600
-  object_id: 2753461d-2649-40ae-4d9a-64a57f6f59d1
-  sha: sha256:32854651788d438ddbcd96466c9d1bc0f9f802f4087aaec91e6ae896e95c424a
+  size: 43448320
+  object_id: 0e4beee3-b8b3-46fe-4c11-c88f6f12132b
+  sha: sha256:e3ea02d254c93dbc238dd70b3132985ee0828c01da8cc98e57998217e98f5225
